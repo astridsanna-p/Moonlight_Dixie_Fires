@@ -1,0 +1,6 @@
+*.gpkg
+*.tif
+*.html
+.ipynb_checkpoints/
+.DS_Store
+.vscode/
