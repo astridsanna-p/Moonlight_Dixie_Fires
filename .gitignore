@@ -1,9 +1,24 @@
+# Data folder as a whole (covers any format you add later)
+data/
+
+# Data and output formats
 *.gpkg
 *.tif
 *.html
 *.csv
-*.png
 *.txt
+*.laz
+*.part
+*.zip
+
+# Images: ignore all, except final figures in figures/
+*.png
+!figures/*.png
+
+# System and editor files
 .ipynb_checkpoints/
 .DS_Store
 .vscode/
+
+# Python cache
+__pycache__/
