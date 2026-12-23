@@ -1,5 +1,6 @@
 # Data folder as a whole (covers any format you add later)
 data/
+old/
 
 # Data and output formats
 *.gpkg
