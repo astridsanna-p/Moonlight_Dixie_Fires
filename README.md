@@ -12,7 +12,7 @@ The project is deliberately small enough to run on a personal computer. Some dri
 
 ## Study area
 
-The study area is on the Plumas National Forest, in the northern Sierra Nevada of California. Elevations range from about 1,060 to 2,390 m on mountainous terrain (median slope about 15°). Before Moonlight, the forests were mostly mixed conifer, with Jeffrey and ponderosa pine woodland and red fir at higher elevations (LANDFIRE EVT 2001). The climate is characterized by dry summers and wet, snowy winters.
+The study area is on the Plumas National Forest, in the northern Sierra Nevada of California. Elevations range from about 1,060 to 2,390 m on mountainous terrain (median slope about 15°). Before Moonlight, the forests were mostly mixed conifer, with Jeffrey and ponderosa pine woodland and red fir at higher elevations (LANDFIRE EVT 2001). The climate is characterized by dry summers and wet, snowy winters. Before fire exclusion, these forests burned frequently, mostly at low to moderate severity: median fire return intervals were about 7 years for yellow pine, 9–12 years for mixed conifer and about 33 years for red fir. Intervals were somewhat longer in the northern Sierra, with higher severity (van Wagtendonk et al. 2018). Since the early twentieth century, fire has become infrequent, and fires that do burn now have a much larger share of high severity (Williams et al. 2023).
 
 - **Moonlight Fire (2007):** burned about 65,000 acres between September 3 and 19, 2007, including about 37,000 acres at uncharacteristically high (stand-replacing) severity ([Sierra Nevada Conservancy](https://sierranevada.ca.gov/local-partners-collaborate-to-restore-moonlight/)).
 - **Dixie Fire (2021):** burned 963,309 acres between July 13 and October 25, 2021, the largest single (non-complex) wildfire in recorded California history ([CAL FIRE](https://www.fire.ca.gov/incidents/2021/7/13/dixie-fire)). It burned through the study area between August 5 and 25.
@@ -95,12 +95,14 @@ Main limitations: this is an observational study (associations, not causal effec
 
 The burn severity and day-of-burning code is adapted from Sean Parks' Earth Engine and R scripts, shared with his permission.
 
-- Parks, S.A. 2014a. Mapping day-of-burning with coarse-resolution satellite fire-detection data. *International Journal of Wildland Fire* 23: 215–223.
-- Parks, S.A., Dillon, G.K., Miller, C. 2014b. A new metric for quantifying burn severity: the relativized burn ratio. *Remote Sensing* 6: 1827–1844.
-- Parks, S.A., Holsinger, L.M., Voss, M.A., Loehman, R.A., Robinson, N.P. 2018. Mean composite fire severity metrics computed with Google Earth Engine offer improved accuracy and expanded mapping potential. *Remote Sensing* 10: 879.
-- Roberts, D.R. et al. 2017. Cross-validation strategies for data with temporal, spatial, hierarchical, or phylogenetic structure. *Ecography* 40: 913–929.
-- McCune, B., Keon, D. 2002. Equations for potential annual direct incident radiation and heat load. *Journal of Vegetation Science* 13: 603–606.
-- Sanna, A. et al. 2025. Assessing fuel treatments and burn severity using global and local analyses. *Fire Ecology* 21: 44.
+- McCune, B., Keon, D. 2002. Equations for potential annual direct incident radiation and heat load. *Journal of Vegetation Science* 13: 603–606. https://doi.org/10.1111/j.1654-1103.2002.tb02087.x
+- Parks, S.A. 2014a. Mapping day-of-burning with coarse-resolution satellite fire-detection data. *International Journal of Wildland Fire* 23: 215–223. https://doi.org/10.1071/WF13138
+- Parks, S.A., Dillon, G.K., Miller, C. 2014b. A new metric for quantifying burn severity: the relativized burn ratio. *Remote Sensing* 6: 1827–1844. https://doi.org/10.3390/rs6031827
+- Parks, S.A., Holsinger, L.M., Voss, M.A., Loehman, R.A., Robinson, N.P. 2018. Mean composite fire severity metrics computed with Google Earth Engine offer improved accuracy and expanded mapping potential. *Remote Sensing* 10: 879. https://doi.org/10.3390/rs10060879
+- Roberts, D.R. et al. 2017. Cross-validation strategies for data with temporal, spatial, hierarchical, or phylogenetic structure. *Ecography* 40: 913–929. https://doi.org/10.1111/ecog.02881
+- Sanna, A., Chamberlain, C., Prichard, S.J., Cansler, C.A., Hudak, A.T., Bienz, C., Moskal, L.M., Kane, V.R. 2025. Assessing fuel treatments and burn severity using global and local analyses. *Fire Ecology* 21: 44. https://doi.org/10.1186/s42408-025-00387-y
+- van Wagtendonk, J.W., Fites-Kaufman, J.A., Safford, H.D., North, M.P., Collins, B.M. 2018. Sierra Nevada bioregion. In: van Wagtendonk, J.W. et al. (eds.), *Fire in California's Ecosystems*, 2nd ed. University of California Press, pp. 249–278. https://doi.org/10.1525/9780520961913
+- Williams, J.N., Safford, H.D., Enstice, N., Steel, Z.L., Paulson, A.K. 2023. High-severity burned area and proportion exceed historic conditions in Sierra Nevada, California, and adjacent ranges. *Ecosphere* 14(1): e04397. https://doi.org/10.1002/ecs2.4397
 
 Data: MTBS, USGS Landsat Collection 2, NASA FIRMS, gridMET, USGS 3DEP, LANDFIRE.
 
