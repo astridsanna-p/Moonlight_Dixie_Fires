@@ -1,4 +1,4 @@
-# Moonlight–Dixie reburn: did past burn severity shape reburn severity?
+# Moonlight–Dixie reburn: how was past burn severity related to reburn severity?
 
 An open Python workflow that explains burn severity with a random forest and SHAP, applied to a reburn in the northern Sierra Nevada, California: the Dixie Fire (2021) burning through the Moonlight Fire (2007).
 
