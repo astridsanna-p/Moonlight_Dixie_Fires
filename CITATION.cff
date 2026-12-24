@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this workflow, please cite it as below."
+title: "Moonlight–Dixie reburn: how was past burn severity related to reburn severity?"
+type: software
+authors:
+  - family-names: Sanna
+    given-names: Astrid
+    email: astrid.sanna.work@gmail.com
+    orcid: "https://orcid.org/0009-0000-2321-3955" 
+repository-code: "https://github.com/astridsanna-p/Moonlight_Dixie_Fires"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-23"
+abstract: >-
+  An open Python workflow that explains burn severity with a random forest and
+  SHAP, applied to the Dixie Fire (2021) burning through the Moonlight Fire (2007)
+  in the northern Sierra Nevada, California. It translates most methods from
+  Sanna et al. (2025) from R to Python, and adds others.
+references:
+  - type: article
+    title: "Assessing fuel treatments and burn severity using global and local analyses"
+    authors:
+      - family-names: Sanna
+        given-names: Astrid
+      - name: "et al."
+    journal: "Fire Ecology"
+    volume: 21
+    start: 44          # article number
+    year: 2025
+    doi: "10.1186/s42408-025-00387-y"
