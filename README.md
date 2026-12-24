@@ -21,6 +21,12 @@ The study area combines:
 - the **reburn area**: where Dixie burned through Moonlight (Moonlight ∩ Dixie, minus areas burned by any other MTBS fire), about 42,200 acres, 67% of Moonlight;
 - a **reference area**: a 3 km ring around Moonlight burned only by Dixie, with no earlier MTBS fire, about 28,900 acres.
 
+<img src="figures/overview_map.png" width="600" alt="The Dixie Fire perimeter, with the Moonlight Fire and the study area inside it">
+
+<img src="figures/observed_rbr_maps.png" width="1000" alt="Moonlight 2007 and Dixie 2021 burn severity (RBR classes) in the study area">
+
+
+
 ### Why a reference area, and how its quality was checked
 
 To ask whether Moonlight changed how Dixie burned, the reburn needs a comparison: places that burned in Dixie but not in Moonlight, and that were otherwise similar. The reference area is that comparison. It is not a statistical control, but if it differed strongly from the reburn before Moonlight, differences in Dixie severity could reflect those differences instead.
@@ -75,7 +81,12 @@ Main limitations: this is an observational study (associations, not causal effec
 
 ## How to run it
 
-1. **Environment:** [add `environment.yml`, or the conda commands]. Main packages: earthengine-api, geemap, geopandas, rasterio, pyogrio, numpy, pandas, scipy, scikit-learn, shap, matplotlib, joblib.
+1. **Environment:** create the conda environment from `environment.yml` and activate it:
+   ```bash
+   conda env create -f environment.yml
+   conda activate geospatial
+   ```
+   Main packages: earthengine-api, geemap, geopandas, pyogrio, rasterio, shapely, pyproj, contextily, numpy, pandas, scipy, scikit-learn, shap, joblib, matplotlib.
 2. **Google Earth Engine:** you need an Earth Engine account and a Cloud project registered for Earth Engine (free for noncommercial use). Run `earthengine authenticate` once, and replace the project ID `ee-astridsanna` in `ee.Initialize()` with yours (notebooks 01, 02, 03b).
 3. **Manual downloads:** FIRMS fire detections for 2021 (MODIS and VIIRS) into `data/firms/`; LANDFIRE EVT 2001, EVT 2016 and CC 2016 into `data/landfire/`. The RBR rasters from notebook 02 are exported to Google Drive and need to be downloaded into `data/severity/`.
 4. **Run the notebooks in order.** Output folders are created automatically.

@@ -1,0 +1,30 @@
+# Conda environment for the Moonlight–Dixie notebooks.
+# Create it:   conda env create -f environment.yml
+# Activate it: conda activate geospatial
+name: geospatial
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  # Earth Engine
+  - earthengine-api
+  - geemap
+  # Spatial data
+  - geopandas
+  - pyogrio
+  - rasterio
+  - shapely
+  - pyproj
+  - contextily          # basemap backgrounds for the README maps
+  # Data and statistics
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - shap
+  - joblib
+  # Plotting
+  - matplotlib
+  # Jupyter (VS Code or JupyterLab)
+  - ipykernel
+  - jupyterlab
